@@ -172,3 +172,14 @@ img{max-width:100%;display:block}
   .btn{width:100%}
   .btn.inline{width:auto}
 }
+
+/* ---- sell page hero (added Dec 2026) ---- */
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero-actions .btn{width:auto}
+.hero-trust{list-style:none;padding:0;margin:1.4rem 0 0;font-size:.98rem;line-height:1.7;color:rgba(246,241,231,.85)}
+#sell-form{scroll-margin-top:90px}
+@media (max-width:760px){
+  .hero-sell{padding:2rem 0}
+  .hero-actions{flex-direction:column}
+  .hero-actions .btn{width:100%}
+}

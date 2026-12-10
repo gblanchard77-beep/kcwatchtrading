@@ -176,10 +176,11 @@ async function submitLeadForm(o){
     if(!r.ok)throw new Error('relay '+r.status);
     if(window.fbq)fbq('track','Lead',{content_category:o.intent||'inquiry',content_name:(o.watchInfo||'').substring(0,90)});
     if(typeof gtag==='function')gtag('event','generate_lead',{content_category:o.intent||'inquiry',content_name:(o.watchInfo||'').substring(0,90)});
+    if(o.intent==='Sell a watch' && typeof gtag==='function') gtag('event','conversion',{'send_to':'AW-18566993668/FUmECLqrzrUdEISut5VF'});
     msg.style.display='block';msg.style.color='#7a6434';msg.textContent=o.successMsg||'Inquiry received. We will be in touch within 24 hours.';
     btn.textContent='Sent \u2713';(o.clearIds||[]).forEach(function(id){var el=document.getElementById(id);if(el)el.value=''});
   }catch(e){
-    msg.style.display='block';msg.style.color='#8a3b3b';msg.textContent='Something went wrong. Please call or text (816) 535-0210.';
+    msg.style.display='block';msg.style.color='#8a3b3b';msg.textContent='Something went wrong. Please call (816) 535-0210 or text 816-535-0232.';
     btn.textContent=o.btnLabel||'Send Inquiry \u2192';btn.disabled=false;
   }
 }
@@ -189,7 +190,7 @@ function submitInquiry(){
 function submitSell(){
   var wi=[val('sBrand'),val('sModel'),val('sReference'),val('sYear')].filter(Boolean).join(' ');
   var det=[val('sCondition')&&'Cond: '+val('sCondition'),val('sBox')&&'Box: '+val('sBox'),val('sPapers')&&'Papers: '+val('sPapers'),val('sLinks')&&'Links: '+val('sLinks'),val('sService')&&'Service: '+val('sService'),val('sPrice')&&'Ask: '+val('sPrice'),(val('sCity')||val('sState'))&&'Loc: '+[val('sCity'),val('sState')].filter(Boolean).join(', '),val('sNotes')].filter(Boolean).join(' | ');
-  submitLeadForm({watchInfo:'SELL: '+wi,intent:'Sell a watch',message:det,successMsg:'Received. We will come back with a market-based offer. Text photos to (816) 535-0210 to speed things up.',clearIds:['fieldName','fieldContact','sBrand','sModel','sReference','sYear','sCondition','sBox','sPapers','sLinks','sService','sPrice','sCity','sState','sNotes']});
+  submitLeadForm({watchInfo:'SELL: '+wi,intent:'Sell a watch',message:det,successMsg:'Received. We will come back with a market-based offer. Text photos to 816-535-0232 to speed things up.',clearIds:['fieldName','fieldContact','sBrand','sModel','sReference','sYear','sCondition','sBox','sPapers','sLinks','sService','sPrice','sCity','sState','sNotes']});
 }
 function submitSource(){
   var wi=[val('qBrand'),val('qModel'),val('qReference')].filter(Boolean).join(' ');
