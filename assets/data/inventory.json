@@ -1572,6 +1572,32 @@
         "assets/images/office/rolex-submariner-date-black-kcwt-1027/424.jpg"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "slug": "rolex-daytona-kcwt-1029",
+      "status": "Reserved",
+      "brand": "Rolex",
+      "model": "Daytona",
+      "nickname": "",
+      "reference": "116520",
+      "stockId": "KCWT-1029",
+      "year": "2008",
+      "cardDate": "",
+      "condition": "Pre-owned",
+      "set": "Complete Set",
+      "price": 19000,
+      "caseSize": "",
+      "material": "",
+      "dial": "",
+      "bracelet": "",
+      "included": "Watch with original box and papers",
+      "description": "Rolex Daytona ref. 116520. Year 2008, pre-owned condition. Included: Watch with original box and papers. Contact us for full details.",
+      "image": "",
+      "cardImage": "",
+      "order": -26,
+      "descAuto": true,
+      "source": "office",
+      "updated": "2026-12-17"
     }
   ],
   "reviews": [
