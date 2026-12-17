@@ -1592,12 +1592,17 @@
       "bracelet": "",
       "included": "Watch with original box and papers",
       "description": "Rolex Daytona ref. 116520. Year 2008, pre-owned condition. Included: Watch with original box and papers. Contact us for full details.",
-      "image": "",
-      "cardImage": "",
+      "image": "assets/images/office/rolex-daytona-kcwt-1029/447.jpg",
+      "cardImage": "assets/images/office/rolex-daytona-kcwt-1029/447_card.jpg",
       "order": -26,
       "descAuto": true,
       "source": "office",
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "gallery": [
+        "assets/images/office/rolex-daytona-kcwt-1029/447.jpg",
+        "assets/images/office/rolex-daytona-kcwt-1029/448.jpg",
+        "assets/images/office/rolex-daytona-kcwt-1029/449.jpg"
+      ]
     },
     {
       "slug": "rolex-gmt-master-ii-batgirl-kcwt-1028",
