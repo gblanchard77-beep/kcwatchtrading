@@ -1642,6 +1642,32 @@
         "assets/images/office/rolex-gmt-master-ii-batgirl-kcwt-1028/437.jpg"
       ],
       "updated": "2026-12-17"
+    },
+    {
+      "slug": "rolex-yacht-master-42-kcwt-1031",
+      "status": "Reserved",
+      "brand": "Rolex",
+      "model": "Yacht-Master 42",
+      "nickname": "",
+      "reference": "226627",
+      "stockId": "KCWT-1031",
+      "year": "2026",
+      "cardDate": "",
+      "condition": "Unworn",
+      "set": "Complete Set",
+      "price": 23500,
+      "caseSize": "42mm",
+      "material": "RLX titanium",
+      "dial": "",
+      "bracelet": "Oyster",
+      "included": "Watch with original box and papers",
+      "description": "Rolex Yacht-Master 42 ref. 226627. Year 2026, unworn condition. 42mm RLX titanium case, Oyster bracelet. Included: Watch with original box and papers. Contact us for full details.",
+      "image": "",
+      "cardImage": "",
+      "order": -28,
+      "descAuto": true,
+      "source": "office",
+      "updated": "2026-12-18"
     }
   ],
   "reviews": [
