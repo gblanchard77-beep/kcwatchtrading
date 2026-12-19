@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-19T16:29:22.344Z",
+  "updated": "2026-12-19T20:51:21.263Z",
   "posts": [
     {
       "image": "assets/images/ig/live1.jpg",
+      "permalink": "https://www.instagram.com/p/DhI2DHToV1k/",
+      "alt": "A watch in a drawer isn't doing anything.",
+      "timestamp": "2026-12-19T17:30:00+0000",
+      "media_type": "image"
+    },
+    {
+      "image": "assets/images/ig/live2.jpg",
       "permalink": "https://www.instagram.com/p/DhIbONWklAp/",
       "alt": "Ready to sell one you don't reach for anymore?",
       "timestamp": "2026-12-19T13:30:00+0000",
       "media_type": "image"
     },
     {
-      "image": "assets/images/ig/live2.jpg",
+      "image": "assets/images/ig/live3.jpg",
       "permalink": "https://www.instagram.com/p/DhGRP3oDHHh/",
       "alt": "Why our posts say \"a previous example.\"",
       "timestamp": "2026-12-18T17:30:00+0000",
       "media_type": "image"
     },
     {
-      "image": "assets/images/ig/live3.jpg",
+      "image": "assets/images/ig/live4.jpg",
       "permalink": "https://www.instagram.com/p/DhF1khGnkM-/",
       "alt": "SOLD",
       "timestamp": "2026-12-18T13:30:00+0000",
       "media_type": "image"
     },
     {
-      "image": "assets/images/ig/live4.jpg",
+      "image": "assets/images/ig/live5.jpg",
       "permalink": "https://www.instagram.com/p/DhDsUE-lQwC/",
       "alt": "Trade toward the next one.",
       "timestamp": "2026-12-17T17:30:00+0000",
       "media_type": "image"
     },
     {
-      "image": "assets/images/ig/live5.jpg",
+      "image": "assets/images/ig/live6.jpg",
       "permalink": "https://www.instagram.com/p/DhDRV2wgG2V/",
       "alt": "AVAILABLE",
       "timestamp": "2026-12-17T13:30:00+0000",
       "media_type": "image"
     },
     {
-      "image": "assets/images/ig/live6.jpg",
+      "image": "assets/images/ig/live7.jpg",
       "permalink": "https://www.instagram.com/p/DhBHoIsjMnt/",
       "alt": "Own a Submariner and thinking about selling?",
       "timestamp": "2026-12-16T17:30:00+0000",
       "media_type": "image"
     },
     {
-      "image": "assets/images/ig/live7.jpg",
+      "image": "assets/images/ig/live8.jpg",
       "permalink": "https://www.instagram.com/p/DhAsvLEmBRW/",
       "alt": "AVAILABLE",
       "timestamp": "2026-12-16T13:30:00+0000",
       "media_type": "image"
     },
     {
-      "image": "assets/images/ig/live8.jpg",
+      "image": "assets/images/ig/live9.jpg",
       "permalink": "https://www.instagram.com/p/Dg-i6_OFzQt/",
       "alt": "Inherited a Rolex and not sure where to start?",
       "timestamp": "2026-12-15T17:30:01+0000",
-      "media_type": "image"
-    },
-    {
-      "image": "assets/images/ig/live9.jpg",
-      "permalink": "https://www.instagram.com/p/Dg-IFGlFyIM/",
-      "alt": "Got the box? Bring it.",
-      "timestamp": "2026-12-15T13:30:00+0000",
       "media_type": "image"
     }
   ]
