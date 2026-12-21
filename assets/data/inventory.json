@@ -1662,12 +1662,15 @@
       "bracelet": "Oyster",
       "included": "Watch with original box and papers",
       "description": "Rolex Yacht-Master 42 ref. 226627. Year 2026, unworn condition. 42mm RLX titanium case, Oyster bracelet. Included: Watch with original box and papers. Contact us for full details.",
-      "image": "",
-      "cardImage": "",
+      "image": "assets/images/office/rolex-yacht-master-42-kcwt-1031/460.jpg",
+      "cardImage": "assets/images/office/rolex-yacht-master-42-kcwt-1031/460_card.jpg",
       "order": -28,
       "descAuto": true,
       "source": "office",
-      "updated": "2026-12-18"
+      "updated": "2026-12-21",
+      "gallery": [
+        "assets/images/office/rolex-yacht-master-42-kcwt-1031/460.jpg"
+      ]
     },
     {
       "slug": "rolex-yacht-master-ii-regatta-kcwt-1030",
