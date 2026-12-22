@@ -1390,7 +1390,7 @@
     },
     {
       "slug": "rolex-submariner-date-starbucks-kcwt-1023",
-      "status": "Available",
+      "status": "Reserved",
       "brand": "Rolex",
       "model": "Submariner Date \"Starbucks\"",
       "nickname": "",
@@ -1426,11 +1426,11 @@
         "assets/images/office/rolex-submariner-date-starbucks-kcwt-1023/392.jpg",
         "assets/images/office/rolex-submariner-date-starbucks-kcwt-1023/380.jpg"
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     {
       "slug": "rolex-datejust-kcwt-1024",
-      "status": "Available",
+      "status": "Reserved",
       "brand": "Rolex",
       "model": "DateJust",
       "nickname": "",
@@ -1466,7 +1466,7 @@
         "assets/images/office/rolex-datejust-kcwt-1024/404.jpg",
         "assets/images/office/rolex-datejust-kcwt-1024/405.jpg"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-22"
     },
     {
       "slug": "rolex-sea-dweller-kcwt-1026",
