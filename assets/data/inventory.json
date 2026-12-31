@@ -1795,12 +1795,24 @@
       "bracelet": "Oyster",
       "included": "Watch with original box and papers",
       "description": "Rolex Submariner Date (Black) ref. 126610LN-0001. Year 2026, unworn condition. 41mm Oystersteel case, Oyster bracelet. Included: Watch with original box and papers. Contact us for full details.",
-      "image": "",
-      "cardImage": "",
+      "image": "assets/images/office/rolex-submariner-date-black-kcwt-1034/489.jpg",
+      "cardImage": "assets/images/office/rolex-submariner-date-black-kcwt-1034/489_card.jpg",
       "order": -32,
       "descAuto": true,
       "source": "office",
-      "updated": "2026-12-30"
+      "updated": "2026-12-31",
+      "gallery": [
+        "assets/images/office/rolex-submariner-date-black-kcwt-1034/489.jpg",
+        "assets/images/office/rolex-submariner-date-black-kcwt-1034/490.jpg",
+        "assets/images/office/rolex-submariner-date-black-kcwt-1034/491.jpg",
+        "assets/images/office/rolex-submariner-date-black-kcwt-1034/492.jpg",
+        "assets/images/office/rolex-submariner-date-black-kcwt-1034/493.jpg",
+        "assets/images/office/rolex-submariner-date-black-kcwt-1034/494.jpg",
+        "assets/images/office/rolex-submariner-date-black-kcwt-1034/495.jpg",
+        "assets/images/office/rolex-submariner-date-black-kcwt-1034/496.jpg",
+        "assets/images/office/rolex-submariner-date-black-kcwt-1034/497.jpg",
+        "assets/images/office/rolex-submariner-date-black-kcwt-1034/498.jpg"
+      ]
     },
     {
       "slug": "tudor-black-bay-gmt-kcwt-1033",
@@ -1838,7 +1850,8 @@
         "assets/images/office/tudor-black-bay-gmt-kcwt-1033/483.jpg",
         "assets/images/office/tudor-black-bay-gmt-kcwt-1033/484.jpg",
         "assets/images/office/tudor-black-bay-gmt-kcwt-1033/485.jpg",
-        "assets/images/office/tudor-black-bay-gmt-kcwt-1033/486.jpg"
+        "assets/images/office/tudor-black-bay-gmt-kcwt-1033/486.jpg",
+        "assets/images/office/tudor-black-bay-gmt-kcwt-1033/488.jpg"
       ]
     }
   ],
